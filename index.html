@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="نور — مكتبة إلكترونية لاكتشاف الكتب والروايات والمعرفة.">
+  <title>نور | مكتبتك لاكتشاف الحكايات</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container navbar">
+      <a class="brand" href="index.html" aria-label="نور - الصفحة الرئيسية"><span class="brand-mark">ن</span><span>نور<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <a class="active" href="index.html">الرئيسية</a>
+        <a href="books.html">الكتب</a>
+        <a href="#categories">التصنيفات</a>
+        <a href="#about">عن المكتبة</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="nav-favorites" href="books.html?filter=favorites"><i class="fa-regular fa-heart"></i><span>المفضلة</span><b class="favorite-count">0</b></a>
+        <a class="btn btn-small" href="books.html">استكشف الكتب <i class="fa-solid fa-arrow-left"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-pad" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow"><i class="fa-solid fa-sparkles"></i> مكانك الأقرب إلى المعرفة</span>
+          <h1>كل كتاب هو<br><span class="gradient-text">بداية حكاية.</span></h1>
+          <p>اكتشف عوالم جديدة، وسّع أفكارك، واعثر على كتابك القادم وسط مجموعة مختارة بعناية لكل قارئ.</p>
+          <div class="hero-actions">
+            <a class="btn" href="books.html">اكتشف مكتبتنا <i class="fa-solid fa-arrow-left"></i></a>
+            <a class="btn btn-outline" href="#categories">تصفح التصنيفات</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>+2500</strong><span>كتاب متاح</span></div>
+            <div><strong>+18</strong><span>تصنيف متنوع</span></div>
+            <div><strong>+12K</strong><span>قارئ سعيد</span></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal" aria-label="مجموعة كتب مرسومة بأغلفة ملونة">
+          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+          <span class="floating-note note-top"><i class="fa-solid fa-bookmark"></i> اقرأ واكتشف</span>
+          <div class="book-scene">
+            <div class="showcase-book book-back"><span>رحلة إلى الذات</span><small>تطوير الذات</small><b>NOOR</b></div>
+            <div class="showcase-book book-middle"><span>فن التفكير</span><small>أفكار تستحق التأمل</small><b>NOOR</b></div>
+            <div class="showcase-book book-front"><small>NOOR COLLECTION</small><strong>بين<br>السُطور</strong><span>حكايات تُلهمك</span><i></i></div>
+          </div>
+          <span class="floating-note note-bottom"><i class="fa-solid fa-star"></i> حكايتك القادمة هنا</span>
+          <span class="visual-spark spark-one">✦</span><span class="visual-spark spark-two">✧</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories-section section-pad" id="categories">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="eyebrow">تصفّح حسب اهتمامك</span><h2>مساحتك، <span class="gradient-text">اختياراتك.</span></h2><p>كل اهتمام له حكاية، ابدأ من التصنيف الأقرب إليك.</p></div>
+          <a class="text-link" href="books.html">كل التصنيفات <i class="fa-solid fa-arrow-left"></i></a>
+        </div>
+        <div class="category-timeline">
+          <svg class="timeline-svg" viewBox="0 0 1000 590" preserveAspectRatio="none" aria-hidden="true">
+            <path class="timeline-path" d="M 120 105 C 245 15, 285 175, 430 145 S 690 20, 820 135 S 930 275, 790 340 S 565 500, 430 420 S 200 350, 105 500" />
+          </svg>
+          <a class="category-card cat-one reveal" href="books.html?category=الروايات"><span class="category-icon"><i class="fa-solid fa-book-open"></i></span><span class="category-number">01</span><h3>الروايات</h3><p>حكايات تأخذك إلى عوالم أخرى.</p><span class="category-arrow"><i class="fa-solid fa-arrow-left"></i></span></a>
+          <a class="category-card cat-two reveal" href="books.html?category=تطوير الذات"><span class="category-icon"><i class="fa-solid fa-seedling"></i></span><span class="category-number">02</span><h3>تطوير الذات</h3><p>خطوات صغيرة نحو نسخة أفضل.</p><span class="category-arrow"><i class="fa-solid fa-arrow-left"></i></span></a>
+          <a class="category-card cat-three reveal" href="books.html?category=التاريخ"><span class="category-icon"><i class="fa-solid fa-landmark"></i></span><span class="category-number">03</span><h3>التاريخ</h3><p>رحلات بين أحداث صنعت العالم.</p><span class="category-arrow"><i class="fa-solid fa-arrow-left"></i></span></a>
+          <a class="category-card cat-four reveal" href="books.html?category=العلوم"><span class="category-icon"><i class="fa-solid fa-atom"></i></span><span class="category-number">04</span><h3>العلوم</h3><p>أسئلة تفتح أبواب الاكتشاف.</p><span class="category-arrow"><i class="fa-solid fa-arrow-left"></i></span></a>
+          <a class="category-card cat-five reveal" href="books.html?category=الأدب"><span class="category-icon"><i class="fa-solid fa-feather-pointed"></i></span><span class="category-number">05</span><h3>الأدب</h3><p>كلمات تترك أثرًا لا يُنسى.</p><span class="category-arrow"><i class="fa-solid fa-arrow-left"></i></span></a>
+          <a class="category-card cat-six reveal" href="books.html?category=التكنولوجيا"><span class="category-icon"><i class="fa-solid fa-microchip"></i></span><span class="category-number">06</span><h3>التكنولوجيا</h3><p>أفكار تصنع ملامح المستقبل.</p><span class="category-arrow"><i class="fa-solid fa-arrow-left"></i></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-section section-pad" id="featured">
+      <div class="container">
+        <div class="section-heading reveal"><div><span class="eyebrow">اختيارات تستحق وقتك</span><h2>كتب نرشحها <span class="gradient-text">لك.</span></h2><p>مجموعة مختارة لتكون بداية قراءتك القادمة.</p></div><a class="text-link" href="books.html">اكتشف كل الكتب <i class="fa-solid fa-arrow-left"></i></a></div>
+        <div class="books-grid" id="featured-books"></div>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="about">
+      <div class="container about-panel reveal"><div class="about-symbol">ن</div><div><span class="eyebrow">عن نور</span><h2>مساحة هادئة، <span class="gradient-text">وأفكار بلا حدود.</span></h2><p>نور مكتبة رقمية تساعدك تكتشف كتبًا جديدة حسب اهتماماتك، وتحتفظ بعناوينك المفضلة في مكان واحد. ابدأ رحلة القراءة على مهل، واختر الحكاية التي تشبهك.</p><a class="btn" href="books.html">ابدأ الاستكشاف <i class="fa-solid fa-arrow-left"></i></a></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">ن</span><span>نور<span class="brand-dot">.</span></span></a><p>كل كتاب نافذة، وكل قراءة بداية.</p><span>© <span id="year"></span> نور — جميع الحقوق محفوظة</span></div></footer>
+</body>
+</html>
